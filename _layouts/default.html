@@ -15,7 +15,7 @@
     <meta name="theme-color" content="#f3f5f8">
     <meta http-equiv="content-language" content="en-us">
     <meta name="google-site-verification" content="_dLzt_aq7qG4BRrG1MzbVvc40PNOmhtQNhfNHURbrPE">
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ '/images/antennae-icon.png' | relative_url }}">
     {% include analytics_head.html %}
   </head>
 
@@ -24,10 +24,10 @@
 
     <header class="site-header">
       <div class="wide-container header-inner">
-        <a class="site-brand" href="{{ '/' | relative_url }}" aria-label="Qingzheng Yu, home">
-          <span class="brand-mark" aria-hidden="true">QY</span>
+        <a class="site-brand" href="{{ '/' | relative_url }}" aria-label="{{ site.name }}, home">
+          <span class="brand-mark" aria-hidden="true"><img src="{{ '/images/antennae-icon.png' | relative_url }}" width="36" height="36" alt="" style="border-radius: inherit"></span>
           <span class="brand-copy">
-            <strong>Qingzheng Yu</strong>
+            <strong>{{ site.name }}</strong>
             <span>Astrophysicist</span>
           </span>
         </a>
