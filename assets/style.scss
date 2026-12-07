@@ -26,7 +26,7 @@
 html {
   background: var(--paper);
   color: var(--ink);
-  font-size: 100%;
+  font-size: clamp(100%, calc(96% + 0.3vw), 112.5%);
   scroll-behavior: smooth;
 }
 
@@ -37,7 +37,7 @@ body {
     var(--paper);
   color: var(--ink);
   font-family: var(--font-body);
-  font-size: 17px;
+  font-size: 1.0625rem;
   font-weight: 400;
   line-height: 1.72;
   text-rendering: optimizeLegibility;
@@ -121,7 +121,7 @@ sub {
 .eyebrow {
   color: var(--accent);
   font-family: var(--font-display);
-  font-size: 0.73rem;
+  font-size: .875rem;
   font-weight: 700;
   letter-spacing: 0.18em;
   line-height: 1.4;
@@ -146,6 +146,7 @@ sub {
 
 .header-inner {
   display: flex;
+  flex-wrap: wrap;
   min-height: 88px;
   align-items: center;
   justify-content: space-between;
@@ -168,7 +169,7 @@ sub {
   border-radius: 50%;
   color: var(--accent-deep);
   font-family: var(--font-display);
-  font-size: 0.76rem;
+  font-size: 1rem;
   font-weight: 700;
   letter-spacing: 0.06em;
 }
@@ -181,25 +182,26 @@ sub {
 
 .brand-copy strong {
   font-family: var(--font-display);
-  font-size: 0.96rem;
+  font-size: 1.0625rem;
   font-weight: 700;
   letter-spacing: -0.01em;
 }
 
 .brand-copy span {
   color: var(--muted);
-  font-size: 0.72rem;
+  font-size: .875rem;
   letter-spacing: 0.06em;
 }
 
 .site-nav {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: flex-end;
   gap: 4px;
   color: var(--muted);
   font-family: var(--font-display);
-  font-size: 0.84rem;
+  font-size: 1rem;
   font-weight: 600;
 }
 
@@ -251,7 +253,7 @@ sub {
   border: 1px solid transparent;
   border-radius: 999px;
   font-family: var(--font-display);
-  font-size: 0.86rem;
+  font-size: 1rem;
   font-weight: 700;
   transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 160ms ease;
 }
@@ -299,7 +301,7 @@ sub {
   align-items: center;
   gap: 9px;
   font-family: var(--font-display);
-  font-size: 0.86rem;
+  font-size: 1rem;
   font-weight: 700;
 }
 
@@ -439,7 +441,7 @@ sub {
 
 .hero-meta dt {
   color: #89a1bd;
-  font-size: 0.72rem;
+  font-size: .875rem;
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -447,7 +449,7 @@ sub {
 
 .hero-meta dd {
   color: #c8d4e4;
-  font-size: 0.82rem;
+  font-size: 1rem;
   line-height: 1.55;
 }
 
@@ -540,7 +542,7 @@ sub {
   margin-bottom: 4px;
   color: #dce9fb;
   font-family: var(--font-display);
-  font-size: 0.66rem;
+  font-size: .875rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -624,7 +626,7 @@ sub {
 .card-index {
   color: var(--accent);
   font-family: var(--font-display);
-  font-size: 0.72rem;
+  font-size: .875rem;
   font-weight: 700;
   letter-spacing: 0.1em;
 }
@@ -640,7 +642,7 @@ sub {
 
 .focus-card p {
   color: var(--muted);
-  font-size: 0.91rem;
+  font-size: 1.0625rem;
   line-height: 1.66;
 }
 
@@ -657,7 +659,7 @@ sub {
   border: 1px solid var(--line);
   border-radius: 999px;
   color: var(--muted);
-  font-size: 0.68rem;
+  font-size: .875rem;
   letter-spacing: 0.02em;
 }
 
@@ -739,7 +741,7 @@ sub {
 
 .featured-data span {
   color: #9eb3ce;
-  font-size: 0.79rem;
+  font-size: 1rem;
   line-height: 1.4;
 }
 
@@ -880,7 +882,7 @@ sub {
   padding-top: 4px;
   color: var(--accent);
   font-family: var(--font-display);
-  font-size: 0.76rem;
+  font-size: 1rem;
   font-weight: 700;
   letter-spacing: 0.1em;
 }
@@ -902,7 +904,7 @@ sub {
   gap: 14px;
   margin-bottom: 16px;
   color: var(--soft);
-  font-size: 0.72rem;
+  font-size: .875rem;
   letter-spacing: 0.035em;
 }
 
@@ -916,7 +918,7 @@ sub {
 .research-sequence-steps span {
   color: var(--accent);
   font-family: var(--font-display);
-  font-size: 0.62rem;
+  font-size: .875rem;
   font-weight: 700;
   letter-spacing: 0.1em;
 }
@@ -965,7 +967,7 @@ sub {
   border-top: 1px solid rgba(255, 255, 255, 0.13);
   background: #0b1b31;
   color: rgba(235, 244, 255, 0.72);
-  font-size: 0.69rem;
+  font-size: .875rem;
   line-height: 1.45;
 }
 
@@ -979,7 +981,7 @@ sub {
   margin-bottom: 2px;
   color: #fff;
   font-family: var(--font-display);
-  font-size: 0.77rem;
+  font-size: 1rem;
   letter-spacing: 0.04em;
 }
 
@@ -1012,7 +1014,7 @@ sub {
 .research-sequence-hint {
   margin: 10px 4px 0;
   color: var(--soft);
-  font-size: 0.66rem;
+  font-size: .875rem;
   text-align: right;
 }
 
@@ -1027,7 +1029,7 @@ sub {
 .research-copy p {
   margin-bottom: 1.25em;
   color: #526064;
-  font-size: 0.98rem;
+  font-size: 1.0625rem;
   line-height: 1.76;
 }
 
@@ -1064,7 +1066,7 @@ sub {
 .result-list dd {
   margin-top: 2px;
   color: var(--muted);
-  font-size: 0.76rem;
+  font-size: 1rem;
 }
 
 .research-media-grid {
@@ -1115,7 +1117,7 @@ sub {
   padding: 12px 16px 14px;
   border-top: 1px solid var(--line);
   color: var(--soft);
-  font-size: 0.7rem;
+  font-size: .875rem;
   line-height: 1.45;
 }
 
@@ -1126,7 +1128,7 @@ sub {
 .research-copy .authorship-note {
   margin: 12px 0 0;
   color: var(--soft);
-  font-size: 0.72rem;
+  font-size: .875rem;
   letter-spacing: 0.02em;
 }
 
@@ -1154,13 +1156,13 @@ sub {
   border-radius: 12px;
   background: rgba(251, 250, 247, 0.55);
   color: var(--muted);
-  font-size: 0.78rem;
+  font-size: 1rem;
 }
 
 .method-list span {
   color: var(--accent-deep);
   font-family: var(--font-display);
-  font-size: 0.7rem;
+  font-size: .875rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -1195,20 +1197,20 @@ sub {
 
 .publication-list > li > span {
   color: var(--soft);
-  font-size: 0.76rem;
+  font-size: 1rem;
   font-weight: 600;
 }
 
 .publication-list p {
   color: var(--muted);
-  font-size: 0.83rem;
+  font-size: 1rem;
   line-height: 1.55;
 }
 
 .publication-list p strong {
   color: var(--ink);
   font-family: var(--font-display);
-  font-size: 0.96rem;
+  font-size: 1.0625rem;
   font-weight: 600;
 }
 
@@ -1300,7 +1302,7 @@ sub {
 
 .gallery-empty-copy > p:last-child {
   color: var(--muted);
-  font-size: 0.96rem;
+  font-size: 1.0625rem;
 }
 
 .gallery-grid {
@@ -1335,7 +1337,7 @@ sub {
   gap: 20px;
   padding: 13px 15px;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: .875rem;
 }
 
 .gallery-item figcaption small {
@@ -1387,7 +1389,7 @@ sub {
 .contact-primary > p:last-child,
 .contact-card address {
   color: var(--muted);
-  font-size: 0.86rem;
+  font-size: 1rem;
   line-height: 1.65;
 }
 
@@ -1414,7 +1416,7 @@ sub {
   justify-content: space-between;
   padding: 11px 0;
   color: var(--muted);
-  font-size: 0.82rem;
+  font-size: 1rem;
 }
 
 .profile-list a:hover {
@@ -1478,13 +1480,13 @@ sub {
 
 .footer-signoff p {
   font-family: var(--font-display);
-  font-size: 0.93rem;
+  font-size: 1.0625rem;
   font-weight: 600;
 }
 
 .footer-signoff small {
   color: var(--soft);
-  font-size: 0.68rem;
+  font-size: .875rem;
 }
 
 .footer-links {
@@ -1493,7 +1495,7 @@ sub {
   justify-content: flex-end;
   gap: 6px 22px;
   color: var(--muted);
-  font-size: 0.76rem;
+  font-size: 1rem;
 }
 
 .footer-links a {
@@ -1657,7 +1659,7 @@ sub {
 
 @media (max-width: 640px) {
   body {
-    font-size: 16px;
+    font-size: 1.0625rem;
   }
 
   .wide-container,
@@ -1683,18 +1685,13 @@ sub {
     width: 100%;
     justify-content: flex-start;
     gap: 1px;
-    overflow-x: auto;
+    flex-wrap: wrap;
     padding-bottom: 2px;
-    scrollbar-width: none;
-  }
-
-  .site-nav::-webkit-scrollbar {
-    display: none;
   }
 
   .site-nav a {
     padding: 7px 9px;
-    font-size: 0.76rem;
+    font-size: 1rem;
   }
 
   .site-nav .nav-cv {
@@ -1800,7 +1797,7 @@ sub {
   }
 
   .research-sequence-frame figcaption > span {
-    font-size: 0.61rem;
+    font-size: .875rem;
   }
 
   .research-sequence-frame figcaption a {
@@ -1809,7 +1806,7 @@ sub {
   }
 
   .research-sequence-frame figcaption a b {
-    font-size: 0.85rem;
+    font-size: 1rem;
   }
 
   .research-sequence-frame:first-child figcaption > span,
