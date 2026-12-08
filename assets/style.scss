@@ -1069,54 +1069,49 @@ sub {
   font-size: 1rem;
 }
 
-.research-media-grid {
+.research-study-section .research-block-heading {
+  margin-bottom: clamp(1.25rem, 3vw, 2rem);
+}
+
+.research-study {
   display: grid;
-  grid-template-columns: minmax(0, 1.16fr) minmax(300px, 0.84fr);
+  grid-template-columns: minmax(0, 1.07fr) minmax(0, 1fr);
+  gap: 1.5rem clamp(1.5rem, 3vw, 2.5rem);
   align-items: start;
-  gap: clamp(42px, 7vw, 82px);
-  padding-left: 69px;
 }
 
-.research-media-reverse {
-  grid-template-columns: minmax(300px, 0.84fr) minmax(0, 1.16fr);
-}
-
-.research-media-reverse .research-figure {
-  order: 2;
-}
-
-.research-media-spectrum {
-  grid-template-columns: minmax(280px, 0.72fr) minmax(0, 1.28fr);
+.study-intro {
+  grid-column: 1 / -1;
+  max-width: 70ch;
+  color: var(--muted);
 }
 
 .research-figure {
+  margin: 0;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 20px;
+  border-radius: 16px;
   background: var(--surface);
+}
+
+.research-figure > a {
+  display: block;
+  cursor: zoom-in;
+}
+
+.research-figure > a:focus-visible {
+  outline-offset: -3px;
 }
 
 .research-figure img {
   width: 100%;
-  aspect-ratio: 1.42;
-  object-fit: cover;
-}
-
-.research-figure-wide img {
-  aspect-ratio: 16 / 9;
-}
-
-.research-figure-spectrum img {
-  aspect-ratio: 1410 / 748;
-  padding: 8px;
-  background: #fff;
-  object-fit: contain;
+  height: auto;
 }
 
 .research-figure figcaption {
   padding: 12px 16px 14px;
   border-top: 1px solid var(--line);
-  color: var(--soft);
+  color: var(--muted);
   font-size: .875rem;
   line-height: 1.45;
 }
@@ -1547,23 +1542,6 @@ sub {
     max-width: 720px;
   }
 
-  .research-media-grid,
-  .research-media-reverse {
-    grid-template-columns: 1fr;
-  }
-
-  .research-media-reverse .research-figure {
-    order: 0;
-  }
-
-  .research-figure img {
-    aspect-ratio: 16 / 9;
-  }
-
-  .research-figure-spectrum img {
-    aspect-ratio: 1410 / 748;
-  }
-
   .gallery-empty {
     grid-template-columns: 1fr;
   }
@@ -1625,8 +1603,10 @@ sub {
     padding-left: 0;
   }
 
-  .research-media-grid {
-    padding-left: 0;
+  .research-study {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 70ch;
+    margin-inline: auto;
   }
 
   .result-list {
@@ -1775,13 +1755,7 @@ sub {
     gap: 0;
   }
 
-  .research-figure img {
-    aspect-ratio: 4 / 3;
-  }
 
-  .research-figure-spectrum img {
-    aspect-ratio: 1410 / 748;
-  }
 
   .research-sequence-steps {
     overflow-x: auto;

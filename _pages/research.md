@@ -88,7 +88,7 @@ description: Research by Qingzheng Yu on neutral hydrogen, galaxy interactions, 
   </div>
 </section>
 
-<section class="research-block">
+<section class="research-block research-study-section">
   <div class="research-block-heading">
     <span>02</span>
     <div>
@@ -97,13 +97,15 @@ description: Research by Qingzheng Yu on neutral hydrogen, galaxy interactions, 
     </div>
   </div>
 
-  <div class="research-media-grid">
-    <figure class="research-figure research-figure-wide">
-      <img src="{{ '/images/merger-ism-cgm.jpg' | relative_url }}" alt="A merger-driven gas-cycle diagram connecting ionized circumgalactic gas, atomic hydrogen, molecular hydrogen, star formation, and AGN activity" loading="lazy">
+  <div class="research-study">
+    <p class="study-intro">Galaxy encounters rearrange angular momentum and compress gas, but the response of the atomic and molecular reservoirs changes from first approach to coalescence. I introduced kinematic asymmetry as an empirical merger-stage indicator and compared paired galaxies with carefully matched isolated controls.</p>
+    <figure class="research-figure">
+      <a href="{{ '/images/merger-ism-cgm.jpg' | relative_url }}" aria-label="View full-size merger diagram">
+        <img src="{{ '/images/merger-ism-cgm.jpg' | relative_url }}" alt="A merger-driven gas-cycle diagram connecting ionized circumgalactic gas, atomic hydrogen, molecular hydrogen, star formation, and AGN activity" loading="lazy">
+      </a>
       <figcaption>Cold-gas cycling through galaxy interactions: H&nbsp;I, H<sub>2</sub>, star formation, AGN activity, and the ionized CGM.</figcaption>
     </figure>
     <div class="research-copy">
-      <p>Galaxy encounters rearrange angular momentum and compress gas, but the response of the atomic and molecular reservoirs changes from first approach to coalescence. I introduced kinematic asymmetry as an empirical merger-stage indicator and compared paired galaxies with carefully matched isolated controls.</p>
       <p>Combining MaNGA integral-field spectroscopy with FAST H&nbsp;I and IRAM&nbsp;30-m CO observations, I find that close passages can enhance star formation efficiency even when the total atomic reservoir changes only modestly. The current programme extends this picture from galaxy pairs to compact groups, where repeated interactions act over longer timescales.</p>
       <div class="inline-links">
         <a href="https://ui.adsabs.harvard.edu/abs/2022ApJ...934..114Y/abstract">H&nbsp;I study · ApJ 2022 <span aria-hidden="true">↗</span></a>
@@ -113,7 +115,7 @@ description: Research by Qingzheng Yu on neutral hydrogen, galaxy interactions, 
   </div>
 </section>
 
-<section class="research-block">
+<section class="research-block research-study-section">
   <div class="research-block-heading">
     <span>03</span>
     <div>
@@ -122,13 +124,15 @@ description: Research by Qingzheng Yu on neutral hydrogen, galaxy interactions, 
     </div>
   </div>
 
-  <div class="research-media-grid research-media-reverse research-media-spectrum">
-    <figure class="research-figure research-figure-spectrum">
-      <img src="{{ '/images/hi-absorption-2023-fig4.webp' | relative_url }}" alt="SDSS images and FAST H I absorption spectra with Gaussian decompositions for J1332+2634, J1512+3050, and J1628+2529" loading="lazy">
+  <div class="research-study">
+    <p class="study-intro">Absorption against compact radio continuum sources can detect cold atomic gas independently of distance. My FAST programme extends this technique to 159 low-power radio sources; across the pilot and completed survey, we identify 15 absorbers and an overall detection rate of about 10%.</p>
+    <figure class="research-figure">
+      <a href="{{ '/images/hi-absorption-2023-fig4.webp' | relative_url }}" aria-label="View full-size absorption spectra">
+        <img src="{{ '/images/hi-absorption-2023-fig4.webp' | relative_url }}" alt="SDSS images and FAST H I absorption spectra with Gaussian decompositions for J1332+2634, J1512+3050, and J1628+2529" loading="lazy">
+      </a>
       <figcaption>Host galaxies and decomposed FAST H&nbsp;I absorption profiles from the pilot survey (Yu et al. 2023, Fig.&nbsp;4).</figcaption>
     </figure>
     <div class="research-copy">
-      <p>Absorption against compact radio continuum sources can detect cold atomic gas independently of distance. My FAST programme extends this technique to 159 low-power radio sources; across the pilot and completed survey, we identify 15 absorbers and an overall detection rate of about 10%.</p>
       <p>The resolved line profiles distinguish regular rotating structures from disturbed, redshifted or blueshifted gas. Most low-power systems are narrow and close to systemic velocity, while comparison with higher-power samples shows an increasing fraction of blueshifted absorbers—evidence that stronger radio activity more effectively drives atomic outflows.</p>
       <div class="inline-links">
         <a href="https://ui.adsabs.harvard.edu/abs/2023ApJ...952..144Y/abstract">Pilot survey · ApJ 2023 <span aria-hidden="true">↗</span></a>
