@@ -1505,6 +1505,11 @@ sub {
 /* Responsive */
 
 @media (max-width: 1020px) {
+  .research-block-featured {
+    margin-inline: 0;
+    padding-inline: clamp(16px, 3vw, 30px);
+  }
+
   .hero-grid {
     grid-template-columns: minmax(0, 1fr) 350px;
     gap: 44px;

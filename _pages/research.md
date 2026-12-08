@@ -101,7 +101,7 @@ description: Research by Qingzheng Yu on neutral hydrogen, galaxy interactions, 
     <p class="study-intro">Galaxy encounters rearrange angular momentum and compress gas, but the response of the atomic and molecular reservoirs changes from first approach to coalescence. I introduced kinematic asymmetry as an empirical merger-stage indicator and compared paired galaxies with carefully matched isolated controls.</p>
     <figure class="research-figure">
       <a href="{{ '/images/merger-ism-cgm.jpg' | relative_url }}" aria-label="View full-size merger diagram">
-        <img src="{{ '/images/merger-ism-cgm.jpg' | relative_url }}" alt="A merger-driven gas-cycle diagram connecting ionized circumgalactic gas, atomic hydrogen, molecular hydrogen, star formation, and AGN activity" loading="lazy">
+        <img src="{{ '/images/merger-ism-cgm.jpg' | relative_url }}" width="1280" height="720" alt="A merger-driven gas-cycle diagram connecting ionized circumgalactic gas, atomic hydrogen, molecular hydrogen, star formation, and AGN activity" loading="lazy">
       </a>
       <figcaption>Cold-gas cycling through galaxy interactions: H&nbsp;I, H<sub>2</sub>, star formation, AGN activity, and the ionized CGM.</figcaption>
     </figure>
@@ -128,7 +128,7 @@ description: Research by Qingzheng Yu on neutral hydrogen, galaxy interactions, 
     <p class="study-intro">Absorption against compact radio continuum sources can detect cold atomic gas independently of distance. My FAST programme extends this technique to 159 low-power radio sources; across the pilot and completed survey, we identify 15 absorbers and an overall detection rate of about 10%.</p>
     <figure class="research-figure">
       <a href="{{ '/images/hi-absorption-2023-fig4.webp' | relative_url }}" aria-label="View full-size absorption spectra">
-        <img src="{{ '/images/hi-absorption-2023-fig4.webp' | relative_url }}" alt="SDSS images and FAST H I absorption spectra with Gaussian decompositions for J1332+2634, J1512+3050, and J1628+2529" loading="lazy">
+        <img src="{{ '/images/hi-absorption-2023-fig4.webp' | relative_url }}" width="1410" height="748" alt="SDSS images and FAST H I absorption spectra with Gaussian decompositions for J1332+2634, J1512+3050, and J1628+2529" loading="lazy">
       </a>
       <figcaption>Host galaxies and decomposed FAST H&nbsp;I absorption profiles from the pilot survey (Yu et al. 2023, Fig.&nbsp;4).</figcaption>
     </figure>
